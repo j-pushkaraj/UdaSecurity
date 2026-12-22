@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:dc2626,100:f97316&height=210&section=header&text=UdaSecurity&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Modular%20Java%2017%20Home%20Security%20%26%20AWS%20Rekognition%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="UdaSecurity Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:dc2626,100:f97316&height=210&section=header&text=UdaSecurity&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Modular%20Java%2017%20Home%20Security%20and%20AWS%20Rekognition%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="UdaSecurity Banner" />
 
   <br/>
 
