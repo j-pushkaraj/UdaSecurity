@@ -68,7 +68,7 @@ flowchart TD
     Parent["catpoint-parent (Maven POM)"] --> ImgMod["image module (com.udacity.catpoint.image)"]
     Parent --> SecMod["security module (com.udacity.catpoint.security)"]
 
-    SecMod -->|"requires (JPMS)"| ImgMod
+    SecMod -->|requires - JPMS| ImgMod
     ImgMod --> ImgSvc["ImageService Interface"]
     ImgSvc --> AwsImg["AwsImageService (AWS Rekognition SDK 2.20)"]
     ImgSvc --> FakeImg["FakeImageService (Local Mock)"]
@@ -76,7 +76,7 @@ flowchart TD
     SecMod --> App["CatpointApp & CatpointGui (Swing + MigLayout)"]
     App --> Service["SecurityService (Core State Machine)"]
     Service --> Repo["PretendDatabaseSecurityRepositoryImpl (Java Prefs + Gson)"]
-    Service -->|"notifies"| Listeners["StatusListener Panels (Display, Control, Sensor, Image)"]
+    Service -->|notifies| Listeners["StatusListener Panels (Display, Control, Sensor, Image)"]
 
     style Parent fill:#0f172a,stroke:#f97316,stroke-width:2px,color:#ffffff
     style ImgMod fill:#7c2d12,stroke:#fb923c,stroke-width:2px,color:#ffffff
