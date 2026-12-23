@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:dc2626,100:f97316&height=210&section=header&text=UdaSecurity&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Modular%20Java%2017%20Home%20Security%20and%20AWS%20Rekognition%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="UdaSecurity Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=UdaSecurity&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Modular%20Java%2017%20Home%20Security%20and%20AWS%20Rekognition%20Platform&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="UdaSecurity Banner" />
 
   <br/>
 
   <!-- Tech Stack Badges -->
-  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-17_JPMS-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17 JPMS" /></a>
-  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Maven-Multi--Module-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven Multi-Module" /></a>
-  <a href="https://aws.amazon.com/rekognition/"><img src="https://img.shields.io/badge/AWS_Rekognition-SDK_2.20-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Rekognition" /></a>
-  <a href="https://junit.org/junit5/"><img src="https://img.shields.io/badge/JUnit_5_%26_Mockito-29_Tests-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5 & Mockito" /></a>
-  <img src="https://img.shields.io/badge/JaCoCo_Coverage-100%25-16a34a?style=for-the-badge&logo=checkmarx&logoColor=white" alt="100% Coverage" />
-  <img src="https://img.shields.io/badge/SpotBugs-0_Defects-dc2626?style=for-the-badge&logo=bugsnag&logoColor=white" alt="SpotBugs 0 Bugs" />
+  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-17_JPMS-1E293B?logo=openjdk&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Java 17 JPMS" /></a>
+  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Maven-Multi--Module-1E293B?logo=apachemaven&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Maven Multi-Module" /></a>
+  <a href="https://aws.amazon.com/rekognition/"><img src="https://img.shields.io/badge/AWS_Rekognition-SDK_2.20-1E293B?logo=amazonaws&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="AWS Rekognition" /></a>
+  <a href="https://junit.org/junit5/"><img src="https://img.shields.io/badge/JUnit_5_%26_Mockito-29_Tests-1E293B?logo=junit5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="JUnit 5 & Mockito" /></a>
+  <img src="https://img.shields.io/badge/JaCoCo_Coverage-100%25-1E293B?logo=checkmarx&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="100% Coverage" />
+  <img src="https://img.shields.io/badge/SpotBugs-0_Defects-1E293B?logo=bugsnag&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SpotBugs 0 Bugs" />
 
   <br/>
 
   <!-- GitHub Dynamic Badges -->
-  <a href="https://github.com/j-pushkaraj/UdaSecurity/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/UdaSecurity?style=for-the-badge&color=dc2626&logo=github" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/UdaSecurity/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/UdaSecurity?style=for-the-badge&color=f97316&logo=github" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/UdaSecurity?style=for-the-badge&color=0f172a&logo=files&logoColor=white" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/UdaSecurity?style=for-the-badge&color=ea580c&logo=git&logoColor=white" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/UdaSecurity/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/UdaSecurity?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/UdaSecurity/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/UdaSecurity?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/UdaSecurity?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/UdaSecurity?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
 
   <br/><br/>
 
@@ -33,19 +33,23 @@
   </p>
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="overview"></a>
-## 🌟 Executive Overview
+## Executive Overview
 
 **UdaSecurity** (Catpoint Security System) is a modular **Java 17** enterprise desktop security platform that monitors physical sensors (`DOOR`, `WINDOW`, `MOTION`), analyzes live camera feeds for feline intrusions via **AWS Rekognition** (with a local offline `FakeImageService` fallback), and orchestrates real-time alarm state transitions through a Swing/MigLayout GUI.
 
 Originally a monolithic application, the codebase was refactored into a **Maven Multi-Module Architecture** (`catpoint-parent` managing decoupled `image` and `security` submodules) enforced by **Java Platform Module System (`module-info.java`)** boundaries, hardened against **SpotBugs 4.8.6** static analysis rules (**0 High/Medium defects**), validated with **29 JUnit 5 & Mockito tests** achieving **100% coverage** on `SecurityService`, and packaged into a self-contained executable fat JAR.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="features"></a>
-## ✨ Key Features Matrix
+## Key Features Matrix
 
 | Pillar | Capability | Technical Implementation |
 | :--- | :--- | :--- |
@@ -56,10 +60,12 @@ Originally a monolithic application, the codebase was refactored into a **Maven 
 | 🧪 **100% Core Test Coverage** | Exhaustive JUnit 5 + Mockito Suite | 26 unit/parameterized tests + 3 integration tests verifying all 11 security requirements with JaCoCo `0.8.15` |
 | 🛡️ **Zero-Defect Static Hygiene** | SpotBugs 4.8.6 Compliance | Resolved `CT_CONSTRUCTOR_THROW`, `SE_BAD_FIELD_STORE`, static write races, and `ConcurrentModificationException` hazards |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="architecture"></a>
-## 🏗️ Modular Architecture & State Machine
+## Modular Architecture & State Machine
 
 ### Maven Multi-Module & JPMS Dependency Graph
 
@@ -78,16 +84,16 @@ flowchart TD
     Service --> Repo["PretendDatabaseSecurityRepositoryImpl (Java Prefs + Gson)"]
     Service -->|notifies| Listeners["StatusListener Panels (Display, Control, Sensor, Image)"]
 
-    style Parent fill:#0f172a,stroke:#f97316,stroke-width:2px,color:#ffffff
-    style ImgMod fill:#7c2d12,stroke:#fb923c,stroke-width:2px,color:#ffffff
-    style SecMod fill:#991b1b,stroke:#f87171,stroke-width:2px,color:#ffffff
-    style ImgSvc fill:#c2410c,stroke:#fdba74,stroke-width:2px,color:#ffffff
-    style AwsImg fill:#ea580c,stroke:#fed7aa,stroke-width:2px,color:#ffffff
-    style FakeImg fill:#9a3412,stroke:#fdba74,stroke-width:2px,color:#ffffff
-    style App fill:#1e293b,stroke:#f97316,stroke-width:2px,color:#ffffff
-    style Service fill:#dc2626,stroke:#fecaca,stroke-width:2px,color:#ffffff
-    style Repo fill:#334155,stroke:#94a3b8,stroke-width:2px,color:#ffffff
-    style Listeners fill:#475569,stroke:#cbd5e1,stroke-width:2px,color:#ffffff
+    style Parent fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style ImgMod fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style SecMod fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style ImgSvc fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style AwsImg fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style FakeImg fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style App fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Service fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Repo fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style Listeners fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
 ```
 
 ### Module & JPMS Breakdown
@@ -97,10 +103,12 @@ flowchart TD
 | **`image`** | `com.udacity.catpoint.image` | `exports com.udacity.catpoint.image` | Reusable image classification library encapsulating `ImageService`, `AwsImageService`, and `FakeImageService` |
 | **`security`** | `com.udacity.catpoint.security` | `opens com.udacity.catpoint.data to com.google.gson` | Core `SecurityService`, `SecurityRepository`, sensor models, Swing GUI panels, and executable JAR assembly |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="screenshots"></a>
-## 📸 Visual Showcase & Runtime Demos
+## Visual Showcase & Runtime Demos
 
 | Intrusion Alert (`ARMED_HOME` + Cat Detected) | All Clear (`NO_ALARM` — No Cats Detected) |
 | :---: | :---: |
@@ -126,10 +134,12 @@ flowchart TD
 
 </details>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="testing-coverage"></a>
-## 🧪 Testing, 100% Coverage & SpotBugs Compliance
+## Testing, 100% Coverage & SpotBugs Compliance
 
 ### Test Suite Breakdown (29 Total Tests)
 
@@ -160,26 +170,30 @@ flowchart TD
 | **`SecurityService` Instruction Coverage** | **100%** (253/253) | Verified via `jacoco-maven-plugin` `0.8.15` |
 | **SpotBugs 4.8.6.0 (`mvn site`)** | **0 High / 0 Medium** | Marked `AwsImageService` & `PretendDatabaseSecurityRepositoryImpl` `final` (`CT_CONSTRUCTOR_THROW`), marked Swing singletons `transient` (`SE_BAD_FIELD_STORE`), synchronized static AWS client init, and fixed sensor collection copy concurrency |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="tech-stack"></a>
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Language & Modules** | ![Java 17](https://img.shields.io/badge/Java-17_JPMS-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Core runtime with strict `module-info.java` boundaries |
-| **Cloud AI** | ![AWS Rekognition](https://img.shields.io/badge/AWS_Rekognition-2.20.0-FF9900?style=flat-square&logo=amazonaws&logoColor=white) | Image label detection for feline intrusion alerts |
-| **Desktop UI** | ![Swing](https://img.shields.io/badge/Java_Swing-MigLayout_5.3-0f172a?style=flat-square&logo=java&logoColor=white) | Responsive desktop control console & sensor dashboard |
-| **Persistence & Utils** | ![Gson & Guava](https://img.shields.io/badge/Gson_2.9.1-Guava_31.1-4285F4?style=flat-square&logo=google&logoColor=white) | JSON serialization into `java.util.prefs.Preferences` & collection helpers |
-| **Logging** | ![SLF4J](https://img.shields.io/badge/SLF4J-1.7.36-475569?style=flat-square) | Lightweight facade & simple logging binding |
-| **Testing & Mocking** | ![JUnit 5](https://img.shields.io/badge/JUnit_5.8.2-Mockito_5.3.1-25A162?style=flat-square&logo=junit5&logoColor=white) | Unit, parameterized, and integration testing |
-| **Quality & Coverage** | ![SpotBugs](https://img.shields.io/badge/SpotBugs_4.8.6-JaCoCo_0.8.15-dc2626?style=flat-square) | Static bytecode defect detection & HTML coverage reporting |
-| **Build & Packaging** | ![Maven](https://img.shields.io/badge/Maven-Assembly_Plugin_3.3.0-C71A36?style=flat-square&logo=apachemaven&logoColor=white) | Multi-module orchestration & fat executable JAR assembly |
+| **Language & Modules** | ![Java 17](https://img.shields.io/badge/Java-17_JPMS-1E293B?logo=openjdk&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Core runtime with strict `module-info.java` boundaries |
+| **Cloud AI** | ![AWS Rekognition](https://img.shields.io/badge/AWS_Rekognition-2.20.0-1E293B?logo=amazonaws&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Image label detection for feline intrusion alerts |
+| **Desktop UI** | ![Swing](https://img.shields.io/badge/Java_Swing-MigLayout_5.3-1E293B?logo=java&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive desktop control console & sensor dashboard |
+| **Persistence & Utils** | ![Gson & Guava](https://img.shields.io/badge/Gson_2.9.1-Guava_31.1-1E293B?logo=google&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | JSON serialization into `java.util.prefs.Preferences` & collection helpers |
+| **Logging** | ![SLF4J](https://img.shields.io/badge/SLF4J-1.7.36-1E293B?style=flat-square&labelColor=090A0F) | Lightweight facade & simple logging binding |
+| **Testing & Mocking** | ![JUnit 5](https://img.shields.io/badge/JUnit_5.8.2-Mockito_5.3.1-1E293B?logo=junit5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Unit, parameterized, and integration testing |
+| **Quality & Coverage** | ![SpotBugs](https://img.shields.io/badge/SpotBugs_4.8.6-JaCoCo_0.8.15-1E293B?style=flat-square&labelColor=090A0F) | Static bytecode defect detection & HTML coverage reporting |
+| **Build & Packaging** | ![Maven](https://img.shields.io/badge/Maven-Assembly_Plugin_3.3.0-1E293B?logo=apachemaven&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Multi-module orchestration & fat executable JAR assembly |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="getting-started"></a>
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Java JDK 17+**
@@ -211,10 +225,12 @@ mvn clean package
 java -jar security/target/security-1.0-SNAPSHOT.jar
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="structure"></a>
-## 📂 Project Structure
+## Project Structure
 
 ```text
 UdaSecurity/
@@ -247,19 +263,21 @@ UdaSecurity/
             └── FakeSecurityRepository.java            # In-memory test double
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
-## 👤 Author & License
+## Author & License
 
 <div align="center">
 
 Crafted with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-dc2626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/j-pushkaraj)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0)](https://github.com/j-pushkaraj)
 
 Licensed under the terms in [`LICENSE.md`](LICENSE.md).
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:dc2626,100:f97316&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
